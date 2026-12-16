@@ -1,14 +1,93 @@
 <!DOCTYPE html>
 <html lang="en">
-    <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
+   
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Oscar Leigh</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
     <h1>Oscar Leigh</h1>
-    <p>cs student</p>
+
+    <header>
+        <nav class="navbar">
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero">
+            <h2>Hi, I'm Oscar</h2>
+            <p>Second-year Computer Science student at the University of Bath.
+                I build iOS apps, games and websites, often against a hackathon 
+                deadline, in my free time, or as part of my university coursework.</p>
+            <p>Currently looking for a 12-month placement starting summer 2027.</p>
+             <a href="#projects" class="btn">See my projects</a>
+             <a href="#contact" class="btn">Get in touch</a>
+        </section>
+
+        <section id="about">
+            <h2>About</h2>
+             <p>I'm studying a Computer Science BSc (Hons) with a professional placement at the University of Bath,
+                   where I finished first year with a First (83.7%).</p>
+             <p>I learn best by building. I've made a neural network from scratch in Python to recognise
+                 handwritten digits, an iOS app at Bath Hack 2026, and games at the Bath Game Jams in
+                 2025 and 2026. Right now I'm working through 100 Days of SwiftUI and teaching myself
+                  web development, which is how this site came about.</p>
+            <p>Outside of programming, I enjoy mountain biking on trails near my home in the North East 
+                and have recently started bouldering regularly.</p>
+</section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+
+            <div class="card-container">
+
+                <div class="card">
+                    <img src="image/project-one.jpg">
+                    <div class="card-content">
+                        <h3>Card 1</h3>
+                        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit.</p>
+                        <a href="#" class="btn">Try it out</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="image/project-two.jpg">
+                    <div class="card-content">
+                        <h3>Card 2</h3>
+                        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit.</p>
+                        <a href="#" class="btn">Try it out</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="image/project-three.jpg">
+                    <div class="card-content">
+                        <h3>Card 3</h3>
+                        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit.</p>
+                        <a href="#" class="btn">Try it out</a>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+    </main>
+
+    <footer id="contact" class="site-footer">
+        <span>Contact:</span>
+        <a href="mailto:oscarleigh@icloud.com">oscarleigh@icloud.com</a>
+        <a href="mailto:ojl47@bath.ac.uk">ojl47@bath.ac.uk</a>
+
+        <span>Links:</span>
+        <a href="https://github.com/oscarleigh">GitHub</a>
+    </footer>
 </body>
 </html>
