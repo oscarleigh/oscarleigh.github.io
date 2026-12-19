@@ -25,7 +25,6 @@
 }
 
 html{
-    background-color: var(--background);
     overscroll-behavior-y: none;
 }
 
@@ -36,6 +35,30 @@ body{
     display: flex;
     flex-direction: column;
     font-family: sans-serif;
+    background-color: var(--background);
+    color: var(--text)
+}
+
+body.dark{
+    --background: rgba(0, 0, 0, 0.95);
+
+    --accent: #333;
+
+    --text: white;
+    --muted-text: #666;
+    --btn-text: white;
+
+    --navbar-text: white;
+    --navbar-hover: rgb(0, 0, 0);
+    
+    --card-background: #333; 
+    --card-box-shadow: rgb(57, 56, 56);
+    --card-text: #dedbdb;
+    --card-btn: #333;
+
+    --footer-background: black;
+    --footer-span: white;
+    --footer-link: rgb(150, 201, 255);
 }
 
 main{
