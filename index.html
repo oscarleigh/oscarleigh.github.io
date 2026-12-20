@@ -44,7 +44,7 @@
                  2025 and 2026. Right now I'm working through 100 Days of SwiftUI and teaching myself
                   web development, which is how this site came about.</p>
             <p>Outside of programming, I enjoy mountain biking on trails near my home in the North East 
-                and have recently started bouldering regularly.</p>
+                and boulder occasionally.</p>
 </section>
 
         <section id="projects">
@@ -53,13 +53,18 @@
             <div class="card-container">
 
                 <div class="card">
-                    <img src="image/find-my-toilet.jpg">
+                    <a href="https://github.com/Daetrail/BathHack2026" tabindex="-1" aria-hidden="true">
+                        <img src="image/find-my-toilet.jpg">
+                    </a>
+                    
                     <div class="card-content">
                         <h3>Find My Toilet</h3>
                         <p class="tags">Swift · SwiftUI · Node.js</p>
-                        <p>An iOS app for finding and reviewing nearby public toilets, 
-                            built in 24 hours at Bath Hack 2026 with two teammates. 
-                            <br> I built the SwiftUI frontend using MVVM architecture.</p>
+                        <p>An iOS app for finding, rating and reviewing nearby public toilets,
+                            built in 24 hours at Bath Hack 2026 in a team of three.
+                            <br> With no prior Swift experience, I built the onboarding, sign-in,
+                            toilet list and add-toilet screens using MVVM. I used mock data so I
+                            could build the UI while my teammates connected the backend.</p>
 
                         <div class="card-links">
                             <a href="https://github.com/Daetrail/BathHack2026" class="btn">See Repository</a>
@@ -68,16 +73,19 @@
                 </div>
 
                 <div class="card">
-                    <img src="image/portal-panic.png">
+                    <a href="https://github.com/oscarleigh/BathGameJam2026" tabindex="-1" aria-hidden="true">
+                        <img src="image/portal-panic.png">
+                    </a>
+                    
                     <div class="card-content">
                         <h3>Portal Panic</h3>
                         <p class="tags">Unity · C#</p>
                         <p>A top-down bullet-hell roguelite with five worlds, 
                             weapon evolutions and boss fights, made in Unity for 
                             Bath Game Jam 2026.
-                        <br> I programmed large parts of game logic in C#, 
-                        using AI tools to prototype quickly within the jam's time 
-                        limit.</p>
+                            <br> I led planning for a team of four and programmed gameplay 
+                            features in C#, including the upgrade screens and new enemy types 
+                            using AI to prototype quickly.</p>
 
                             <div class="card-links">
                                 <a href="https://github.com/oscarleigh/BathGameJam2026" class="btn">See Repository</a>
@@ -87,14 +95,18 @@
                 </div>
 
                 <div class="card">
+                    <!-- <a href="https://github.com/oscarleigh/" tabindex="-1" aria-hidden="true">
+                    </a> -->
                     <img src="image/homework-helper.jpg">
+
                     <div class="card-content">
                         <h3>Homework Helper</h3>
                         <p class="tags">Python · NumPy · OpenCV · Tkinter · OpenAI API</p>
-                        <p>A neural network built from scratch in Python with only 
-                            NumPy, trained to recognise handwritten digits. It 
-                            uses the camera and OpenCV to read digits from paper, 
-                            then the OpenAI API to explain the problem.</p>
+                        <p>A tool that reads handwritten maths problems through a camera and
+                            explains how to solve them, built during my A Levels.
+                        <br>I wrote the neural network from scratch using only NumPy, training
+                            it on the MNIST dataset with backpropagation. OpenCV finds the digits
+                            in the camera image, and the OpenAI API explains the problem.</p>
 
                         <!-- <div class="card-links">
                             <a href="#" class="btn">not yet available</a>
