@@ -54,7 +54,7 @@ body.dark{
     --card-background: #333; 
     --card-box-shadow: rgb(57, 56, 56);
     --card-text: #dedbdb;
-    --card-btn: #333;
+    --card-btn: black;
 
     --footer-background: black;
     --footer-span: white;
