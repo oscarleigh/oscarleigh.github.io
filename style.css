@@ -16,7 +16,7 @@ h1, h2, h3 { font-family: "Space Grotesk", sans-serif; }
     --btn-text: white;
 
     --btn: #333;
-    --btn-hover: #000000;
+    --btn-hover: #878787;
 
     --navbar-text: white;
     --navbar-hover: rgb(57, 56, 56);
@@ -136,6 +136,23 @@ body h3{
     background-color: var(--btn-hover);
 }
 
+.filters{
+    justify-content: center;
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.filters button{
+    font: inherit;
+    cursor: pointer;
+    border: none;
+}
+
+.filters button.active{
+    background-color: var(--btn-hover);
+}
+
 .card-container {
     display: flex;
     justify-content: center;
@@ -152,6 +169,10 @@ body h3{
     margin: 20px;
     display: flex;
     flex-direction: column;
+}
+
+.card[hidden] {
+    display: none;
 }
 
 .card img {

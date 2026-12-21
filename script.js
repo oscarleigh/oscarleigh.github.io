@@ -1,5 +1,5 @@
+//dark mode toggle
 const toggle = document.querySelector("#theme-toggle");
-// console.log(toggle);
 
 const body = document.querySelector("body");
 
@@ -19,6 +19,28 @@ toggle.addEventListener("click", () => {
     localStorage.setItem("theme", isDark ? "dark" : "light");
 
     toggle.textContent = isDark ? "Light Mode" : "Dark Mode";
-    
-    // console.log(localStorage.getItem("theme"));
 })
+
+
+// filter buttons
+const filterButtons = document.querySelectorAll(".filters button");
+const cards = document.querySelectorAll(".card");
+
+filterButtons.forEach(btn => {
+    btn.addEventListener("click", () => {
+        const filter = btn.dataset.filter;
+
+        cards.forEach(card => {
+            if (card.dataset.category !== filter && filter !== "all") {
+                card.hidden = true;
+            } else {
+                card.hidden = false;
+            }
+        })
+
+        filterButtons.forEach(button => {
+            button.classList.remove("active")
+        })
+        btn.classList.add("active")
+    })
+});

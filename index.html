@@ -50,14 +50,22 @@
                   web development, which is how this site came about.</p>
             <p>Outside of programming, I enjoy mountain biking on trails near my home in the North East 
                 and boulder occasionally.</p>
-</section>
+        </section>
 
         <section id="projects">
-            <h3>Projects</h2>
+            <h2>Projects</h2>
+
+                <div class="filters">
+                    <button data-filter="all" class="btn">All</button>
+                    <button data-filter="ios" class="btn">iOS</button>
+                    <button data-filter="games" class="btn">Games</button>
+                    <button data-filter="python" class="btn">Python</button>
+                    <button data-filter="arduino" class="btn">Arduino</button>
+                </div>
 
             <div class="card-container">
 
-                <div class="card">
+                <div class="card" data-category="ios">
                     <a href="https://github.com/Daetrail/BathHack2026" tabindex="-1" aria-hidden="true">
                         <img src="image/find-my-toilet-new.jpg">
                     </a>
@@ -77,7 +85,7 @@
                     </div>
                 </div>
 
-                <div class="card">
+                <div class="card" data-category="games">
                     <a href="https://github.com/oscarleigh/BathGameJam2026" tabindex="-1" aria-hidden="true">
                         <img src="image/portal-panic.png">
                     </a>
@@ -99,7 +107,7 @@
                     </div>
                 </div>
 
-                <div class="card">
+                <div class="card" data-category="python">
                     <!-- <a href="https://github.com/oscarleigh/" tabindex="-1" aria-hidden="true">
                     </a> -->
                     <img src="image/homework-helper.jpg">
@@ -120,7 +128,7 @@
                     </div>
                 </div>
 
-                <div class="card">
+                <div class="card" data-category="arduino">
                     <!-- <a href="https://github.com/oscarleigh/BathGameJam2026" tabindex="-1" aria-hidden="true">
                         <img src="image/portal-panic.png">
                     </a> -->
@@ -143,7 +151,7 @@
                     </div>
                 </div>
 
-                <div class="card">
+                <div class="card" data-category="ios">
                     <a href="https://github.com/oscarleigh/100-days-of-swiftui" tabindex="-1" aria-hidden="true">
                         <img src="image/100-days-of-swiftui.jpg">
                     </a>
