@@ -7,17 +7,18 @@
     <title>Oscar Leigh</title>
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
 </head>
 <body>
-    <h1>Oscar Leigh</h1>
-
     <header>
         <nav class="navbar">
             <ul>
+                <li class="nav-name"><a href="#">Oscar Leigh</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#contact">Contact</a></li>
-                <li class="nav-right">
+                <li>
                     <button id="theme-toggle">toggle theme</button>
                 </li>
             </ul>
@@ -31,12 +32,15 @@
                 I build iOS apps, games and websites, often against a hackathon 
                 deadline, in my free time, or as part of my university coursework.</p>
             <p>Currently looking for a 12-month placement starting summer 2027.</p>
-             <a href="#projects" class="btn">See my projects</a>
-             <a href="#contact" class="btn">Get in touch</a>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn">See my projects</a>
+                <a href="#contact" class="btn">Get in touch</a>
+            </div>
         </section>
 
         <section id="about">
-            <h2>About</h2>
+            <h3>About</h2>
              <p>I'm studying a Computer Science BSc (Hons) with a professional placement at the University of Bath,
                    where I finished first year with a First (83.7%).</p>
              <p>I learn best by building. I've made a neural network from scratch in Python to recognise
@@ -48,7 +52,7 @@
 </section>
 
         <section id="projects">
-            <h2>Projects</h2>
+            <h3>Projects</h2>
 
             <div class="card-container">
 
