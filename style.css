@@ -12,6 +12,7 @@
     --btn-text: white;
 
     --btn: #333;
+    --btn-hover: #000000;
 
     --navbar-text: white;
     --navbar-hover: rgb(57, 56, 56);
@@ -50,6 +51,7 @@ body.dark{
     --btn-text: white;
 
     --btn: #555;
+     --btn-hover: #000000;
 
     --navbar-text: white;
     --navbar-hover: rgb(0, 0, 0);
@@ -104,6 +106,10 @@ h1{
     border: none;
     font: inherit;
     cursor: pointer;
+}
+
+.btn:hover {
+    background-color: var(--btn-hover);
 }
 
 .card-container {
@@ -165,6 +171,10 @@ h1{
     padding-top: 16px;
     display: flex;
     gap: 8px;
+}
+
+.card-links a:hover {
+    background-color: var(--btn-hover);
 }
 
 .btn {
